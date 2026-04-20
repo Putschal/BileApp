@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+coverage/
+.vite/
+src-tauri/target/
+src-tauri/target-fresh*/
+
+# Local runtime / app artifacts
+*.local
+*.tmp
+*.cache
+build_error.log
+out.txt
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS / editor files
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Tauri / local app data
+src-tauri/gen/
+src-tauri/.cargo/
+bibel-studium-pro.exe
+uninstall.exe
+
+# Optional local databases / exports
+*.db-shm
+*.db-wal
